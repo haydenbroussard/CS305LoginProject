@@ -9,4 +9,4 @@ CREATE TABLE IF NOT EXISTS users (
 
 --test user
 INSERT INTO users (username, password_hash)
-VALUES ('student', '$2y$10$3uufY11sHaif/K4f4aiDgOrwYDYOG.kp8uqimoUdR6lb6PY6A8Nb2');
+VALUES ('hayden', '$2y$12$JduMIk2xL0wJzVBcTq/Uh.XQS4ukDoblhLDUWuLC.8KPW3PWahqFm');
