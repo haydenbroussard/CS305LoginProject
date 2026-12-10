@@ -7,6 +7,5 @@ CREATE TABLE IF NOT EXISTS users (
     password_hash VARCHAR(255) NOT NULL
 );
 
---test user
 INSERT INTO users (username, password_hash)
 VALUES ('hayden', '$2y$12$JduMIk2xL0wJzVBcTq/Uh.XQS4ukDoblhLDUWuLC.8KPW3PWahqFm');
